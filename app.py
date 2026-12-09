@@ -1,3 +1,11 @@
+# Streamlit Cloud'un sqlite3 surumu eski oldugu icin (yalnizca bulutta calisir)
+try:
+    __import__("pysqlite3")
+    import sys
+    sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
+except ImportError:
+    pass
+
 import os
 import streamlit as st
 import chromadb

@@ -3,3 +3,4 @@ chromadb
 openai
 gtts
 python-dotenv
+pysqlite3-binary
